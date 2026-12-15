@@ -287,7 +287,7 @@ Following the successful indoor tests, took the quad outside to test autonomous 
 ### Oct 13, 2026: Dual-Tier Telemetry, APM Power Module Integration & ArduPilot Sag Tuning
 - **Dual-Tier Link Architecture Deployed:**
   - Integrated high-speed MAVLink UDP bridge on port 14550 directly into the ESP32-CAM Air Unit firmware alongside the long-range 433 MHz LoRa link.
-  - Verified instant parameter tree download (2 seconds) and sub-second autonomous mission uploads from QGroundControl via Wi-Fi (`BuddyThisAintFreeWifi`).
+  - Verified instant parameter tree download (2 seconds) and sub-second autonomous mission uploads from QGroundControl via Wi-Fi (`AeroLock-Link`).
   - Flight mode transitions now update on OLED and Cockpit HUD in under 20 ms via direct `STATUSTEXT` (Msg #253) decoding.
 - **Power Brownout Diagnostics & APM Module Solution (CONFIRMED FLAWLESS):**
   - Diagnosed intermittent Wi-Fi drops on low battery: combined peak current draw (Wi-Fi 350mA + Camera 160mA + LoRa 110mA = ~700mA surge) caused voltage sags that tripped the ESP32 Brownout Detector (`BOD`).

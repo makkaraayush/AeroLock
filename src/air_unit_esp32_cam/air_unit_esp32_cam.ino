@@ -54,8 +54,8 @@
 #define PCLK_GPIO_NUM     22
 
 // Wi-Fi Access Point Credentials
-const char* AP_SSID = "BuddyThisAintFreeWifi";
-const char* AP_PASS = "notfree123";
+const char* AP_SSID = "AeroLock-Link";
+const char* AP_PASS = "aerolock2026";
 
 // Runtime Camera & Flash States
 int currentFlashDuty  = 0;

@@ -123,7 +123,7 @@ Next up: Calibrating all the ESCs together and starting the tuning process!
 ### Issue 14: LoRa Bandwidth Bottleneck for Heavy Tasks (Dual-Tier Link Architecture)
 - **What happened:** While 433 MHz LoRa is unbeatable for long-range outdoor telemetry, it operates at a narrow effective data rate (~1.5 to 2.0 KB/s). When attempting heavy ground station operations like downloading the entire ArduPilot parameter list (over 900 parameters) or uploading multi-waypoint autonomous mission plans, LoRa took up to a minute or dropped packets under heavy traffic.
 - **The Engineering Solution:** Implemented a **Dual-Tier Link Architecture**:
-  - *Tier 1 (High-Speed Local Wi-Fi):* Added a native MAVLink UDP bridge on port 14550 directly into the ESP32-CAM Air Unit firmware. When the drone is near the operator (pre-flight bench, pit, launch pad), the operator connects their phone or laptop directly to the ESP32-CAM Wi-Fi hotspot (`BuddyThisAintFreeWifi`). QGroundControl automatically links via UDP port 14550 at Megabits/s bandwidth:
+  - *Tier 1 (High-Speed Local Wi-Fi):* Added a native MAVLink UDP bridge on port 14550 directly into the ESP32-CAM Air Unit firmware. When the drone is near the operator (pre-flight bench, pit, launch pad), the operator connects their phone or laptop directly to the ESP32-CAM Wi-Fi hotspot (`AeroLock-Link`). QGroundControl automatically links via UDP port 14550 at Megabits/s bandwidth:
     - Full parameter downloads complete in 2 to 3 seconds.
     - Waypoint mission plans upload instantly in a fraction of a second.
     - Arm/Disarm and Guided commands execute with 0 ms RF latency.

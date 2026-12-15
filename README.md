@@ -58,7 +58,7 @@ AeroLock/
 │   ├── hardware_architecture.md        # Deep dive into timers, commutation, and electrical design
 │   ├── hardware_wiring/README.md       # Pinout tables, PDB distribution, and sensor harnesses
 │   ├── bench_testing_log.md            # Daily bench testing progression & chronological logs
-│   ├── failure_logs.md                 # Complete diary of all 15 issues, root causes, and fixes
+│   ├── failure_logs.md                 # Complete diary of all 16 issues, root causes, and fixes
 │   ├── telemetry_and_video/README.md   # Dual-tier telemetry blueprint, RF design, and wiring schematics
 │   └── testing_logs/                   # Field test logs with video recordings (Tests 01 through 08)
 └── assets/                             # Hardware photography, schematics, and flight footage
@@ -127,7 +127,7 @@ Commercial telemetry radios (SiK 433/915MHz, RFD900) and dedicated 5.8GHz FPV ge
 
 ### Tier 1: High-Speed Wi-Fi MAVLink (Port 14550)
 - **Use Case:** Bench calibration, pre-flight checks, instant waypoint/mission uploads, parameter adjustments, and close-range FPV video.
-- **Protocol:** MAVLink 2 broadcast over UDP Port 14550 via the ESP32 SoftAP (`BuddyThisAintFreeWifi`).
+- **Protocol:** MAVLink 2 broadcast over UDP Port 14550 via the ESP32 SoftAP (`AeroLock-Link`).
 - **Throughput:** Megabits/second. Downloading the complete ArduPilot parameter tree takes ~2 seconds instead of 60+ seconds.
 - **Video:** Dual-HTTP server architecture. Port 80 serves the tactical OSD cockpit and camera controls; Port 81 delivers dedicated, non-blocking 30 FPS MJPEG streaming.
 
@@ -192,7 +192,7 @@ Because the ESP32-CAM's onboard AMS1117-3.3 linear regulator requires 1.1V to 1.
 
 ### Step 4: Connecting QGroundControl
 - **Direct Wi-Fi Mode (Pre-Flight / Pit):**
-  1. Connect your phone or PC to Wi-Fi SSID `BuddyThisAintFreeWifi` (Password: `notfree123`).
+  1. Connect your phone or PC to Wi-Fi SSID `AeroLock-Link` (Password: `aerolock2026`).
   2. Launch QGroundControl. QGC automatically connects over UDP port 14550.
   3. Upload waypoints, sync parameters, or open `http://192.168.4.1/` in your browser for live video.
 - **Long-Range LoRa Mode (Flight):**
