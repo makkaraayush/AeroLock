@@ -3,3 +3,4 @@ build/
 *.elf
 *.hex
 .vscode/
+src/air_unit_esp32_cam/secrets.h

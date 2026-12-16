@@ -180,10 +180,11 @@ Because the ESP32-CAM's onboard AMS1117-3.3 linear regulator requires 1.1V to 1.
    - `SR6_EXT_STAT = 2`, `SR6_EXTRA1 = 4`, `SR6_EXTRA2 = 4`, `SR6_POSITION = 3`, `SR6_RAW_SENS = 2`
 
 ### Step 2: Air Unit (ESP32-CAM)
-1. Open `src/air_unit_esp32_cam/air_unit_esp32_cam.ino` in Arduino IDE.
-2. Select Board: **AI Thinker ESP32-CAM** (PSRAM: Enabled, Flash Frequency: 80MHz).
-3. Connect via FTDI programmer (GPIO 0 jumpered to GND for flashing). Upload the sketch.
-4. Subsequent updates can be flashed wirelessly over-the-air via `http://192.168.4.1/update`.
+1. Copy `src/air_unit_esp32_cam/secrets.h.example` to `src/air_unit_esp32_cam/secrets.h` (gitignored) and set your own SoftAP SSID and WPA2 password (`>= 8` characters).
+2. Open `src/air_unit_esp32_cam/air_unit_esp32_cam.ino` in Arduino IDE.
+3. Select Board: **AI Thinker ESP32-CAM** (PSRAM: Enabled, Flash Frequency: 80MHz).
+4. Connect via FTDI programmer (GPIO 0 jumpered to GND for flashing). Upload the sketch.
+5. Subsequent updates can be flashed wirelessly over-the-air via `http://192.168.4.1/update`.
 
 ### Step 3: Ground Station (ESP32 DevKit)
 1. Open `src/ground_station_esp32/ground_station_esp32.ino` in Arduino IDE.
@@ -192,7 +193,7 @@ Because the ESP32-CAM's onboard AMS1117-3.3 linear regulator requires 1.1V to 1.
 
 ### Step 4: Connecting QGroundControl
 - **Direct Wi-Fi Mode (Pre-Flight / Pit):**
-  1. Connect your phone or PC to Wi-Fi SSID `AeroLock-Link` (Password: `aerolock2026`).
+  1. Connect your phone or PC to the SoftAP SSID configured in `secrets.h` (default: `AeroLock-Link`).
   2. Launch QGroundControl. QGC automatically connects over UDP port 14550.
   3. Upload waypoints, sync parameters, or open `http://192.168.4.1/` in your browser for live video.
 - **Long-Range LoRa Mode (Flight):**

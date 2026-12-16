@@ -53,9 +53,19 @@
 #define HREF_GPIO_NUM     23
 #define PCLK_GPIO_NUM     22
 
-// Wi-Fi Access Point Credentials
-const char* AP_SSID = "AeroLock-Link";
-const char* AP_PASS = "aerolock2026";
+// Wi-Fi Access Point Credentials (configure in secrets.h; see secrets.h.example)
+#if __has_include("secrets.h")
+#include "secrets.h"
+#endif
+#ifndef AEROLOCK_AP_SSID
+#define AEROLOCK_AP_SSID "AeroLock-Link"
+#endif
+#ifndef AEROLOCK_AP_PASS
+#define AEROLOCK_AP_PASS "CHANGE_ME_MIN_8_CHARS"
+#endif
+
+const char* AP_SSID = AEROLOCK_AP_SSID;
+const char* AP_PASS = AEROLOCK_AP_PASS;
 
 // Runtime Camera & Flash States
 int currentFlashDuty  = 0;

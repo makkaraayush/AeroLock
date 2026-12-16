@@ -374,7 +374,7 @@ Because LoRa has a narrower bandwidth window than a direct USB cable, we configu
 5. **Your phone's 4G/5G mobile internet stays active the entire time**, so satellite map tiles load smoothly as you fly.
 
 ### Viewing Close-Range Video & Tactical Cockpit:
-1. In your phone or laptop's Wi-Fi settings, connect to **`AeroLock-Link`** (Password: `aerolock2026`).
+1. In your phone or laptop's Wi-Fi settings, connect to the SoftAP SSID configured in `secrets.h` (default: **`AeroLock-Link`**) using your configured password.
 2. Open Google Chrome, Safari, or any mobile browser and navigate to:
    ```text
    http://192.168.4.1/
