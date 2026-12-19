@@ -22,6 +22,18 @@ Today, this repository is the complete blueprint of that comeback: an autonomous
 
 ---
 
+## Outdoor Flight Demos
+
+*Animated GIF previews auto-play inline on GitHub (full MP4 test footage is archived under `docs/testing_logs/`).*
+
+<p align="center">
+  <img src="assets/media/aerolock_park_flight_preview.gif" alt="AeroLock 500mm outdoor park hover and descent" width="260" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="assets/media/aerolock_sky_flight_preview.gif" alt="AeroLock high-altitude overhead sky pass" width="460" />
+</p>
+
+---
+
 ## 1. Hardware Specifications
 
 | Component | Hardware Specification | Configuration Notes |
